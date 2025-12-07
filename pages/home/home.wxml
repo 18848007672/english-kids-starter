@@ -1,0 +1,99 @@
+<view class="home">
+  <view class="hero card">
+    <view class="hero-left">
+      <view class="tag-level">AI 伴读 · 趣味启蒙</view>
+      <view class="title">每天10分钟<br />英语启蒙好伙伴</view>
+      <view class="subtitle">AI 陪你看图、听故事、跟读单词，快乐成长每一天！</view>
+      <view class="hero-actions">
+        <button class="btn-primary" bindtap="goLearn">开始趣味学习</button>
+        <view class="hero-note">无广告 · 不采集隐私 · 家长安心陪伴</view>
+      </view>
+    </view>
+    <view class="hero-right">
+      <view class="mascot-circle">
+        <image class="mascot" src="/images/Group.jpg" mode="aspectFill"></image>
+        <view class="mascot-badge">AI 伴读</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section card">
+    <view class="myhouse-card" bindtap="goHouse">
+      <image class="myhouse-icon" src="/images/hero/我的家.jpg" mode="aspectFit"></image>
+      <view class="myhouse-text">
+        <view class="myhouse-title">从「我的家」开始</view>
+        <view class="myhouse-subtitle">先认识家里的房间和小物品，再慢慢扩展到外面的世界。</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="divider"></view>
+
+  <view class="section card">
+    <view class="section-title">今日推荐</view>
+    <view class="section-subtitle">从生活场景开始，记住可爱又常用的单词</view>
+    <scroll-view scroll-x class="scene-scroll">
+      <view class="scene-card" wx:for="{{scenes}}" wx:key="id" bindtap="goScene" data-id="{{item.id}}">
+        <view class="scene-icon">
+          <image wx:if="{{item.image}}" src="{{item.image}}" mode="aspectFit" style="width:60rpx;height:60rpx;" />
+          <text wx:else>{{item.emoji}}</text>
+        </view>
+        <view class="scene-name">{{item.name}}</view>
+        <view class="scene-count">{{item.count}} 个单词</view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="section card">
+    <view class="section-title">启蒙玩法</view>
+    <view class="play-grid">
+      <view class="play-item book-read" bindtap="goBookRead">
+        <view class="play-icon play-icon-green book-emoji">
+          📚
+        </view>
+        <view class="play-title">绘本点读</view>
+        <view class="play-desc">一页一图，听故事，跟读英文</view>
+      </view>
+      <view class="play-item" bindtap="goLearn">
+        <view class="play-icon play-icon-pink">Aa</view>
+        <view class="play-title">看图识词</view>
+        <view class="play-desc">看图 + 发音 + 跟读，轻松认识新单词</view>
+      </view>
+      <view class="play-item" bindtap="goGame">
+        <view class="play-icon play-icon-yellow">★</view>
+        <view class="play-title">闯关小游戏</view>
+        <view class="play-desc">听音选图、拼单词，让孩子在游戏中巩固</view>
+      </view>
+      <view class="play-item" bindtap="goAI">
+        <view class="play-icon play-icon-blue">AI</view>
+        <view class="play-title">AI 伴读</view>
+        <view class="play-desc">一句一句读，AI 语音温柔纠正发音</view>
+      </view>
+    </view>
+    <view class="play-grid play-grid-bottom">
+      <view class="play-item" bindtap="goPhonics">
+        <view class="play-icon play-icon-blue">
+          <image src="/images/字母/入口.png" mode="aspectFit" style="width:56rpx;height:56rpx;" />
+        </view>
+        <view class="play-title">字母拼读</view>
+        <view class="play-desc">26 个字母发音 + 示例单词，打好基础</view>
+      </view>
+      <view class="play-item disabled" bindtap="goMore">
+        <view class="play-icon play-icon-pink">…</view>
+        <view class="play-title">更多玩法</view>
+        <view class="play-desc">后续可以继续扩展更多有趣内容</view>
+      </view>
+    </view>
+  </view>
+
+  <view class="section card guardian-card">
+    <view class="guardian-title">给家长的一点说明</view>
+    <view class="guardian-text">
+      本小程序仅用于家庭场景下的英语启蒙练习，不含广告，不强制注册，
+      不采集与学习无关的隐私信息。内容简单、安全、可控，方便家长陪伴孩子一起学习。
+    </view>
+  </view>
+</view>
+
+
+

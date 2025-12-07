@@ -1,0 +1,12 @@
+{
+  "desc": "孩子英语启蒙小程序 sitemap",
+  "rules": [
+    {
+      "action": "allow",
+      "page": "*"
+    }
+  ]
+}
+
+
+

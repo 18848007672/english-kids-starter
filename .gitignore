@@ -1,0 +1,21 @@
+# Dependencies
+/node_modules
+/my-node-app/node_modules
+
+# Uploads from the local server
+/my-node-app/uploads
+
+# WeChat Mini Program specific
+/miniprogram_npm
+/project.private.config.json
+
+# macOS
+.DS_Store
+
+# IDE settings
+.vscode/
+
+# Ignore accidental JDK bundle
+/pkgBook/book/oracleJdk-21.jdk/
+
+

@@ -1,0 +1,45 @@
+page {
+  padding-bottom: 180rpx; /* 自定义 TabBar 悬浮，底部留白避免遮挡 */
+  background: #fbf4e9;
+  font-family: -apple-system, BlinkMacSystemFont, "Helvetica Neue", "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, #FF9EB3, #FF7A9A);
+  color: #ffffff;
+  border-radius: 999rpx;
+  padding: 16rpx 40rpx;
+  font-size: 30rpx;
+  box-shadow: 0 8rpx 20rpx rgba(255, 122, 154, 0.35);
+}
+
+.tag-level {
+  display: inline-block;
+  padding: 6rpx 20rpx;
+  border-radius: 999rpx;
+  font-size: 22rpx;
+  color: #FF7A9A;
+  background-color: #FFE6EE;
+}
+
+.card {
+  background: #FFFFFF;
+  border-radius: 32rpx;
+  padding: 32rpx;
+  box-shadow: 0 10rpx 30rpx rgba(255, 150, 150, 0.15);
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 12rpx;
+}
+
+.section-subtitle {
+  font-size: 24rpx;
+  color: #999999;
+}
+
+
+

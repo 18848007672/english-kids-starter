@@ -1,0 +1,14 @@
+{
+  "name": "english-kids-starter",
+  "version": "1.0.0",
+  "private": true,
+  "description": "WeChat Mini Program - English Kids Starter",
+  "scripts": {
+    "compress": "node scripts/compress-images.js"
+  },
+  "devDependencies": {
+    "glob": "^10.3.10",
+    "sharp": "^0.33.4"
+  }
+}
+

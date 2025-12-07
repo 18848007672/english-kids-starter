@@ -1,0 +1,150 @@
+page {
+  background-color: #f5f1ea; /* 淡雅的纸张色 */
+  font-family: "Varela Round", -apple-system, "Helvetica Neue", sans-serif;
+  min-height: 100vh;
+}
+
+.container {
+  padding: 30rpx;
+}
+
+/* === 顶部 Header === */
+.shelf-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40rpx;
+  padding: 0 10rpx;
+}
+
+.header-icon {
+  width: 80rpx;
+  height: 80rpx;
+  margin-right: 20rpx;
+  /* 简单的 Emoji 占位，如果有图片可替换 */
+  background: #fff;
+  border-radius: 50%; 
+  padding: 10rpx;
+}
+
+.title {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #4a3b28;
+  margin-bottom: 4rpx;
+}
+
+.subtitle {
+  font-size: 24rpx;
+  color: #8c7a6b;
+}
+
+/* === 绘本列表 === */
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30rpx;
+}
+
+.book-card {
+  background: #ffffff;
+  border-radius: 30rpx;
+  overflow: hidden;
+  box-shadow: 0 8rpx 24rpx rgba(139, 115, 85, 0.1);
+  display: flex; /* 左图右文布局 */
+  height: 240rpx;
+  transition: all 0.2s;
+}
+
+.card-hover {
+  transform: scale(0.98);
+  background-color: #fafafa;
+}
+
+/* 封面部分 */
+.cover-wrapper {
+  width: 200rpx;
+  height: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.book-cover {
+  width: 100%;
+  height: 100%;
+  background-color: #eee;
+}
+
+/* 状态标签 */
+.status-tag {
+  position: absolute;
+  top: 10rpx;
+  left: 10rpx;
+  font-size: 20rpx;
+  font-weight: bold;
+  padding: 4rpx 12rpx;
+  border-radius: 8rpx;
+  box-shadow: 0 2rpx 4rpx rgba(0,0,0,0.2);
+}
+
+.tag-new {
+  background-color: #ff6b81; /* 红色 */
+  color: white;
+}
+
+.tag-progress {
+  background-color: #a3cb86; /* 绿色 */
+  color: white;
+}
+
+/* 信息部分 */
+.book-info {
+  flex: 1;
+  padding: 30rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.book-title {
+  font-size: 32rpx;
+  font-weight: bold;
+  color: #333;
+  line-height: 1.4;
+  /* 限制两行显示 */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.book-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.page-count {
+  font-size: 24rpx;
+  color: #999;
+  background: #f5f5f5;
+  padding: 4rpx 12rpx;
+  border-radius: 10rpx;
+}
+
+.read-btn {
+  background: #eba340;
+  color: white;
+  font-size: 24rpx;
+  font-weight: bold;
+  padding: 10rpx 24rpx;
+  border-radius: 30rpx;
+}
+
+/* === 底部 === */
+.shelf-footer {
+  text-align: center;
+  font-size: 24rpx;
+  color: #ccc;
+  margin-top: 60rpx;
+  margin-bottom: 40rpx;
+}

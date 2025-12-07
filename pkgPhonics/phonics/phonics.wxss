@@ -1,0 +1,62 @@
+.phonics {
+  padding: 32rpx;
+}
+
+.phonics-top {
+  margin-bottom: 24rpx;
+}
+
+.phonics-card {
+  text-align: center;
+  margin-bottom: 24rpx;
+}
+
+.phonics-image {
+  width: 100%;
+  height: 260rpx;
+  border-radius: 32rpx;
+  margin-bottom: 16rpx;
+}
+
+.phonics-letter {
+  font-size: 80rpx;
+  font-weight: 700;
+  color: #FF7A9A;
+}
+
+.phonics-sound {
+  margin-top: 8rpx;
+  font-size: 28rpx;
+  color: #333333;
+}
+
+.phonics-word {
+  margin-top: 12rpx;
+  font-size: 26rpx;
+  color: #666666;
+}
+
+.phonics-list {
+  margin-bottom: 24rpx;
+}
+
+.letter-scroll {
+  white-space: nowrap;
+}
+
+.letter-item {
+  display: inline-block;
+  padding: 12rpx 18rpx;
+  margin-right: 8rpx;
+  border-radius: 999rpx;
+  background: #FFF2F7;
+  color: #FF7A9A;
+  font-size: 26rpx;
+}
+
+.letter-item.active {
+  background: #FF7A9A;
+  color: #FFFFFF;
+}
+
+

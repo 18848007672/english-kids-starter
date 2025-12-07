@@ -1,0 +1,10 @@
+<view class="more">
+  <view class="card more-card">
+    <view class="section-title">更多玩法 · 敬请期待</view>
+    <view class="section-subtitle">
+      这里将来可以继续扩展更多有趣的启蒙内容，比如儿歌、口语表达、小测验等。
+    </view>
+  </view>
+</view>
+
+

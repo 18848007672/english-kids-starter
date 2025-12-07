@@ -1,0 +1,144 @@
+page {
+  background-color: #fbf4e9;
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+}
+
+.container {
+  padding: 30rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* 顶部进度 */
+.progress-bar {
+  text-align: center;
+  padding: 20rpx 0;
+}
+.progress-text {
+  font-size: 28rpx;
+  color: #8c7a6b;
+  background: #ffeacc;
+  padding: 8rpx 24rpx;
+  border-radius: 30rpx;
+}
+
+/* 核心卡片 */
+.card {
+  width: 100%;
+  background: #ffffff;
+  border-radius: 40rpx;
+  padding: 60rpx 40rpx;
+  box-sizing: border-box;
+  box-shadow: 0 10rpx 30rpx rgba(235, 163, 64, 0.1);
+  text-align: center;
+  margin-top: 20rpx;
+  position: relative;
+}
+
+.en-text {
+  font-size: 48rpx;
+  color: #4a3b28;
+  font-weight: bold;
+  margin-bottom: 20rpx;
+  line-height: 1.4;
+}
+
+.cn-text {
+  font-size: 30rpx;
+  color: #999;
+  margin-bottom: 50rpx;
+}
+
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  background: #f0f8ff;
+  padding: 16rpx 32rpx;
+  border-radius: 50rpx;
+  color: #4a90e2;
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.icon-speaker {
+  width: 36rpx;
+  height: 36rpx;
+  margin-right: 10rpx;
+  /* 这里的图片如果是本地资源需要替换 */
+  background-color: #4a90e2; 
+}
+
+/* 反馈区域 */
+.feedback-area {
+  margin-top: 40rpx;
+  text-align: center;
+  animation: fadeIn 0.5s ease;
+}
+.score-badge {
+  display: inline-block;
+  color: #ff6b81;
+  font-weight: bold;
+}
+.score-num { font-size: 64rpx; }
+.score-unit { font-size: 32rpx; }
+.comment {
+  font-size: 30rpx;
+  color: #4a3b28;
+  margin-top: 10rpx;
+}
+
+/* 底部操作 */
+.action-area {
+  margin-top: 80rpx;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 300rpx;
+  justify-content: space-between;
+}
+
+.record-btn-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.record-btn {
+  width: 140rpx;
+  height: 140rpx;
+  background: linear-gradient(135deg, #eba340, #ff8c42);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10rpx 20rpx rgba(235, 163, 64, 0.4);
+  transition: all 0.3s;
+}
+
+.record-tip {
+  margin-top: 20rpx;
+  font-size: 28rpx;
+  color: #8c7a6b;
+}
+
+/* 录音中的动画状态 */
+.recording .record-btn {
+  transform: scale(1.1);
+  box-shadow: 0 0 0 20rpx rgba(235, 163, 64, 0.2);
+}
+
+.next-btn {
+  font-size: 32rpx;
+  color: #eba340;
+  font-weight: bold;
+  padding: 20rpx 60rpx;
+  background: #fff;
+  border-radius: 40rpx;
+  box-shadow: 0 4rpx 10rpx rgba(0,0,0,0.05);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20rpx); }
+  to { opacity: 1; transform: translateY(0); }
+}

@@ -1,0 +1,73 @@
+/* Root */
+.tab-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 160rpx;
+  pointer-events: none;
+  z-index: 9999;
+}
+
+.tab-bar-bg {
+  position: absolute;
+  bottom: 20rpx; /* 悬浮起来！ */
+  left: 30rpx;
+  right: 30rpx;
+  width: auto;
+  height: 120rpx;
+  background: #ffffff;
+  border-radius: 60rpx; /* 超大圆角，像胶囊 */
+  /* 强烈的卡通投影 */
+  box-shadow: 0 10rpx 20rpx rgba(235, 163, 64, 0.2);
+  border: 4rpx solid #fff9f0; /* 奶色描边 */
+  pointer-events: auto;
+}
+
+.tab-bar-item {
+  flex: 1;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  position: relative;
+  top: -10rpx; /* 图标稍微浮出来一点 */
+  pointer-events: auto;
+}
+
+.icon-box {
+  width: 64rpx;
+  height: 64rpx;
+  margin-bottom: 6rpx;
+  transition: all 0.3s;
+}
+
+.tab-icon {
+  width: 100%;
+  height: 100%;
+}
+
+.tab-text {
+  color: #d7ccc8; /* 浅棕色 */
+  font-size: 20rpx;
+}
+
+.tab-text-active {
+  color: #ff6b81;
+  font-weight: 900;
+  font-size: 22rpx;
+}
+
+@keyframes bounce {
+  0% { transform: scale(1); }
+  30% { transform: scale(1.25); }
+  50% { transform: scale(0.9); }
+  70% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.animate-bounce {
+  animation: bounce 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94) both;
+}
+

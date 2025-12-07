@@ -1,0 +1,38 @@
+<view class="phonics">
+  <view class="card phonics-top">
+    <view class="section-title">字母拼读</view>
+    <view class="section-subtitle">26 个字母发音 + 示例单词，打好语音基础。</view>
+  </view>
+
+  <view class="card phonics-card">
+    <image
+      wx:if="{{currentLetter.image}}"
+      class="phonics-image"
+      src="{{currentLetter.image}}"
+      mode="aspectFit"
+    ></image>
+    <view class="phonics-letter" bindtap="playLetter">
+      {{currentLetter.letter}}
+    </view>
+    <view class="phonics-sound">/{{currentLetter.sound}}/</view>
+    <view class="phonics-word" bindtap="playWord">
+      {{currentLetter.word}} - {{currentLetter.cn}}
+    </view>
+  </view>
+
+  <view class="card phonics-list">
+    <scroll-view scroll-x class="letter-scroll" show-scrollbar="false">
+      <view
+        class="letter-item {{index === currentIndex ? 'active' : ''}}"
+        wx:for="{{letters}}"
+        wx:key="letter"
+        data-index="{{index}}"
+        bindtap="selectLetter"
+      >
+        {{item.letter}}
+      </view>
+    </scroll-view>
+  </view>
+</view>
+
+

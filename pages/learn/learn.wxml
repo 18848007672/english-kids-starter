@@ -1,0 +1,41 @@
+<view class="learn">
+  <view class="card word-card">
+    <view class="word-header">
+      <view class="tag-level">L1 · 日常启蒙</view>
+      <view class="word-progress">{{currentIndex + 1}} / {{words.length}}</view>
+    </view>
+    <view class="word-image-wrap">
+      <image class="word-image" src="{{currentWord.image}}" mode="aspectFit" bindtap="playAudio"></image>
+    </view>
+    <view class="word-text" bindtap="playAudio">{{currentWord.en}}</view>
+    <view class="word-phonetic">/{{currentWord.phonetic}}/</view>
+    <view class="word-cn">{{currentWord.cn}}</view>
+    <view class="sentence">{{currentWord.sentenceEn}}</view>
+    <view class="sentence-cn">{{currentWord.sentenceCn}}</view>
+  </view>
+
+  <view class="card actions-card">
+    <view class="action-row">
+      <button class="btn-primary action-btn" type="default" bindtap="playAudio">
+        播放发音
+      </button>
+      <button class="action-btn outline" type="default" bindtap="startFollowRead">
+        跟我读
+      </button>
+    </view>
+    <view class="action-row bottom">
+      <button class="nav-btn prev" type="default" bindtap="prevWord" disabled="{{currentIndex === 0}}">
+        上一个
+      </button>
+      <button class="nav-btn next" type="default" bindtap="nextWord" disabled="{{currentIndex === words.length - 1}}">
+        下一个
+      </button>
+    </view>
+    <view class="ai-tip">
+      想要 AI 帮忙一句一句纠正发音？可以去底部「AI 伴读」页体验更智能的跟读模式。
+    </view>
+  </view>
+</view>
+
+
+

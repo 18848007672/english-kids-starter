@@ -1,0 +1,45 @@
+<view class="book-container">
+  
+  <!-- 绘本展示卡片 -->
+  <view class="story-card">
+    <!-- 图片区 -->
+    <view class="image-frame">
+      <image 
+        class="story-image" 
+        src="{{currentContent.image}}" 
+        mode="aspectFit"
+      ></image>
+    </view>
+
+    <!-- 文字区 -->
+    <view class="text-frame">
+      <view class="story-text">{{currentContent.text}}</view>
+    </view>
+  </view>
+
+  <!-- 底部控制栏 -->
+  <view class="control-panel">
+    <!-- 播放按钮 -->
+    <button class="btn-play" bindtap="playAudio">
+      🔊 听这一页
+    </button>
+
+    <!-- 翻页按钮组 -->
+    <view class="nav-group">
+      <button 
+        class="btn-nav prev" 
+        bindtap="prevPage" 
+        disabled="{{currentPage === 0}}"
+      >上一页</button>
+      
+      <view class="page-indicator">{{currentPage + 1}} / {{pages.length}}</view>
+      
+      <button 
+        class="btn-nav next" 
+        bindtap="nextPage"
+        disabled="{{currentPage === pages.length - 1}}"
+      >下一页</button>
+    </view>
+  </view>
+
+</view>

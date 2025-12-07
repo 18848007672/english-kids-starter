@@ -1,0 +1,50 @@
+<view class="container">
+  <!-- 顶部标题 -->
+  <view class="shelf-header">
+    <image class="header-icon" src="/assets/icon-book.png" mode="aspectFit" />
+    <view class="header-text">
+      <view class="title">奇妙绘本馆</view>
+      <view class="subtitle">精选原版绘本，听故事磨耳朵</view>
+    </view>
+  </view>
+
+  <!-- 绘本列表 -->
+  <view class="book-list">
+    <view
+      wx:for="{{list}}"
+      wx:key="id"
+      class="book-card"
+      bindtap="openBook"
+      data-id="{{item.id}}"
+      hover-class="card-hover"
+    >
+      <!-- 封面图容器 -->
+      <view class="cover-wrapper">
+        <image
+          class="book-cover"
+          src="{{item._cover}}"
+          mode="aspectFill"
+          binderror="onCoverError"
+          data-index="{{index}}"
+        ></image>
+
+        <!-- 进度标签 (根据不同状态显示不同颜色) -->
+        <view class="status-tag {{item.progressText === 'NEW' ? 'tag-new' : 'tag-progress'}}">
+          {{item.progressText}}
+        </view>
+      </view>
+
+      <!-- 绘本信息 -->
+      <view class="book-info">
+        <view class="book-title">{{item.title}}</view>
+        <view class="book-meta">
+          <text class="page-count">{{item.pagesCount}} 页</text>
+          <view class="read-btn">立即阅读</view>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 底部装饰 -->
+  <view class="shelf-footer">更多精彩绘本即将上线...</view>
+</view>

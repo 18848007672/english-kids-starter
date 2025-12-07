@@ -1,0 +1,9 @@
+.more {
+  padding: 32rpx;
+}
+
+.more-card {
+  text-align: left;
+}
+
+

@@ -1,0 +1,33 @@
+<view class="container">
+  <!-- 顶部关卡指示 -->
+  <view class="level-badge">
+    <text>第 {{round}} 关</text>
+  </view>
+
+  <!-- 核心互动区：点击播放声音 -->
+  <!-- 增加 ripple 动画效果提示用户点击 -->
+  <view class="question-area" bindtap="playQuestionAudio">
+    <view class="sound-btn-wrapper">
+      <view class="sound-btn">
+        <image class="icon-sound" src="/assets/icon-sound-white.png" mode="aspectFit"></image>
+      </view>
+      <view class="sound-ripple"></view>
+    </view>
+    <text class="instruction-text">点击播放单词发音</text>
+  </view>
+
+  <!-- 选项网格 (2x2布局) -->
+  <view class="options-grid">
+    <block wx:for="{{options}}" wx:key="id">
+      <view 
+        class="option-card" 
+        bindtap="chooseOption" 
+        data-id="{{item.id}}"
+        hover-class="card-hover"
+      >
+        <!-- 图片容器 -->
+        <image class="option-image" src="{{item.image}}" mode="aspectFill"></image>
+      </view>
+    </block>
+  </view>
+</view>
