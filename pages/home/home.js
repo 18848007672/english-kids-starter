@@ -20,10 +20,10 @@ Page({
 
   // === 核心跳转逻辑 ===
 
-  // 1. 绘本点读 (进入分包页面)
+  // 1. 绘本点读 (进入书架，选择 4 本之一)
   goBookRead() {
     wx.navigateTo({
-      url: '/pkgBook/book/book',
+      url: '/pkgBook/shelf/shelf',
       fail: (err) => {
         console.error('跳转失败，请检查 app.json 分包配置', err);
         wx.showToast({ title: '功能即将上线', icon: 'none' });

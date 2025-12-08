@@ -1,3 +1,144 @@
+/* AI伴读页面样式美化 */
+.progress-bar {
+  width: 100%;
+  padding: 18rpx 0 8rpx 0;
+  text-align: center;
+}
+.progress-text {
+  font-size: 26rpx;
+  color: #FF7A9A;
+  font-weight: 700;
+  letter-spacing: 2rpx;
+}
+.container {
+  padding: 24rpx;
+}
+.card {
+  background: #fff;
+  border-radius: 32rpx;
+  box-shadow: 0 8rpx 32rpx rgba(255, 190, 210, 0.18);
+  margin-bottom: 32rpx;
+  padding: 32rpx 28rpx 28rpx 28rpx;
+  border: 1rpx solid #f3e6e6;
+  text-align: center;
+}
+.en-text {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 12rpx;
+}
+.cn-text {
+  font-size: 26rpx;
+  color: #B08B8B;
+  margin-bottom: 18rpx;
+}
+.play-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(90deg, #FF7A9A, #FFB6C4);
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 700;
+  border-radius: 999rpx;
+  padding: 16rpx 40rpx;
+  box-shadow: 0 8rpx 24rpx rgba(255, 190, 210, 0.22);
+  margin: 0 auto;
+  margin-bottom: 8rpx;
+}
+.icon-speaker {
+  width: 36rpx;
+  height: 36rpx;
+  margin-right: 12rpx;
+}
+.feedback-area {
+  margin-bottom: 24rpx;
+  text-align: center;
+}
+.score-badge {
+  display: inline-flex;
+  align-items: baseline;
+  background: linear-gradient(90deg, #FFD37A, #FFB347);
+  border-radius: 999rpx;
+  padding: 8rpx 28rpx;
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #FF7A9A;
+  margin-bottom: 8rpx;
+}
+.score-num {
+  font-size: 38rpx;
+  font-weight: 800;
+  color: #FF5A7A;
+  margin-right: 8rpx;
+}
+.score-unit {
+  font-size: 24rpx;
+  color: #B08B8B;
+}
+.comment {
+  font-size: 24rpx;
+  color: #56718C;
+  margin-top: 6rpx;
+}
+.action-area {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 18rpx;
+}
+.record-btn-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+.record-btn {
+  width: 80rpx;
+  height: 80rpx;
+  background: linear-gradient(135deg, #FFF7E6, #FFE6F0 80%);
+  border-radius: 50%;
+  box-shadow: 0 8rpx 24rpx #FFD37A;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 8rpx;
+}
+.icon-mic {
+  width: 48rpx;
+  height: 48rpx;
+}
+.record-tip {
+  font-size: 22rpx;
+  color: #FF7A9A;
+  font-weight: 600;
+}
+.record-btn-wrapper.recording .record-btn {
+  animation: breath 1.2s infinite alternate;
+  box-shadow: 0 0 32rpx 8rpx #FFB6C4;
+}
+@keyframes breath {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.08); }
+}
+.next-btn {
+  background: linear-gradient(90deg, #7ACBFF, #5BA8FF);
+  color: #fff;
+  font-size: 26rpx;
+  font-weight: 700;
+  border-radius: 999rpx;
+  padding: 16rpx 40rpx;
+  box-shadow: 0 8rpx 24rpx rgba(122, 203, 255, 0.22);
+  margin-left: 18rpx;
+  display: flex;
+  align-items: center;
+}
+.arrow {
+  font-size: 32rpx;
+  margin-left: 8rpx;
+}
 page {
   background-color: #fbf4e9;
   font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;

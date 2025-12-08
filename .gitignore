@@ -17,5 +17,8 @@
 
 # Ignore accidental JDK bundle
 /pkgBook/book/oracleJdk-21.jdk/
+# Ignore any accidental JDK bundles anywhere
+**/oracleJdk-21.jdk/
+
 
 
